@@ -1,12 +1,12 @@
 {
-    "version": "0.4.3",
+    "version": "0.4.4",
     "description": "Anime tracker and player with danmaku, based on Bangumi",
     "homepage": "https://github.com/shirumesu/MelonBanG",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/shirumesu/MelonBanG/releases/download/v0.4.3/MelonBanG-0.4.3-windows-x64.zip",
-            "hash": "166a9455575fe56fc003c11bd09ca8db0c21b265faaa310859feaa64611c2a35"
+            "url": "https://github.com/shirumesu/MelonBanG/releases/download/v0.4.4/MelonBanG-0.4.4-windows-x64.zip",
+            "hash": "720bba6813eff357ef18f04d451d9e9846ce6c005960707da1b542a0a3f506a4"
         }
     },
     "shortcuts": [
