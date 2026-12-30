@@ -1,0 +1,26 @@
+{
+    "version": "0.4.3",
+    "description": "Anime tracker and player with danmaku, based on Bangumi",
+    "homepage": "https://github.com/shirumesu/MelonBanG",
+    "license": "GPL-3.0-only",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/shirumesu/MelonBanG/releases/download/v0.4.3/MelonBanG-0.4.3-windows-x64.zip",
+            "hash": "166a9455575fe56fc003c11bd09ca8db0c21b265faaa310859feaa64611c2a35"
+        }
+    },
+    "shortcuts": [
+        [
+            "melonbang.exe",
+            "MelonBanG"
+        ]
+    ],
+    "persist": "downloads",
+    "post_uninstall": [
+        "if ($cmd -eq 'uninstall') {",
+        "    'Run', 'Explorer\\StartupApproved\\Run' | ForEach-Object {",
+        "        Remove-ItemProperty -Path \"HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\$_\" -Name 'MelonBanG' -ErrorAction Ignore",
+        "    }",
+        "}"
+    ]
+}
